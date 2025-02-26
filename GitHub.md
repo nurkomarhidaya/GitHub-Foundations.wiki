@@ -12,6 +12,14 @@ Prasyarat
 
 Bayangkan Anda adalah pengembang perangkat lunak baru di sebuah perusahaan yang menulis perangkat lunak avionik untuk pesawat komersial. Kontrol kualitas sangat penting, dan pengembang bekerja dalam tim kecil menggunakan Git untuk kontrol versi. Anda pernah mendengar tentang kontrol versi, tetapi Anda belum pernah menggunakan Git, jadi Anda ingin mengejar ketinggalan!
 
+## Mengonfigurasi Git
+1. Di Cloud Shell, untuk memeriksa ulang apakah Git telah diinstal, ketik :git --version
+
+> git --version
+
+
+
+
 Anda memutuskan untuk membangun situs web yang memungkinkan Anda dan teman-teman Anda berbagi gambar kucing Anda, sehingga Anda dapat belajar Git di lingkungan yang menyenangkan sebelum membawa pengetahuan itu ke tempat kerja. Anda mulai membangun situs dengan menggunakan Git untuk melacak perubahan dan menyimpan semua file kode sumber yang dicadangkan jika server mati. Tetapi sebelum terjun langsung ke Git, Anda harus membahas dasar-dasarnya
 
 Dalam modul ini, Anda akan mendapatkan pengantar kontrol versi, dan Git. Git mungkin tampak sedikit samar pada awalnya, dan bahkan terkadang membuat frustrasi. Tetapi jika Anda mempelajarinya selangkah demi selangkah, Anda akan menemukan bahwa ada alasan mengapa Git dengan cepat menjadi sistem kontrol versi paling populer di dunia—tidak hanya untuk pengembang perangkat lunak, tetapi juga untuk tim yang menulis dokumentasi dan berkolaborasi dalam pekerjaan lain.
