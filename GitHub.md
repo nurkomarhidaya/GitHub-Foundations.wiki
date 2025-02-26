@@ -26,6 +26,39 @@ Dalam modul ini, Anda akan:
 * Memahami sistem kontrol versi terdistribusi, seperti Git
 * Kenali perbedaan antara Git dan GitHub dan peran yang mereka mainkan dalam siklus hidup pengembangan perangkat lunak
 
+# Apa itu kontrol versi?
 
+Sistem kontrol versi (VCS) adalah program atau sekumpulan program yang melacak perubahan pada kumpulan file. Salah satu tujuan VCS adalah untuk dengan mudah mengingat versi sebelumnya dari file individu atau seluruh proyek. Tujuan lainnya adalah untuk memungkinkan beberapa anggota tim mengerjakan sebuah proyek, bahkan pada file yang sama, pada saat yang sama tanpa memengaruhi pekerjaan satu sama lain.
+
+Nama lain untuk VCS adalah sistem manajemen konfigurasi perangkat lunak (SCM). Kedua istilah ini sering digunakan secara bergantian—pada kenyataannya, dokumentasi resmi Git terletak di [git-scm.com](https://git-scm.com/). Secara teknis, kontrol versi hanyalah salah satu praktik yang terlibat dalam SCM. VCS dapat digunakan untuk proyek selain perangkat lunak, termasuk buku dan tutorial online.
+
+Dengan VCS, Anda dapat:
+
+* Lihat semua perubahan yang dibuat pada proyek Anda, kapan perubahan dibuat, dan siapa yang membuatnya.
+* Sertakan pesan dengan setiap perubahan untuk menjelaskan alasan di baliknya.
+* Ambil versi sebelumnya dari seluruh proyek atau file individual.
+* Buat cabang, di mana perubahan dapat dilakukan secara eksperimental. Fitur ini memungkinkan beberapa set perubahan yang berbeda (misalnya, fitur atau perbaikan bug) untuk dikerjakan pada saat yang sama, mungkin oleh orang yang berbeda, tanpa memengaruhi cabang utama. Nantinya, Anda dapat menggabungkan perubahan yang ingin Anda simpan kembali ke cabang utama.
+* Lampirkan tag ke versi—misalnya, untuk menandai rilis baru.
+
+Git adalah VCS sumber terbuka yang cepat, serbaguna, sangat terukur, gratis. Penulis utamanya adalah Linus Torvalds, pencipta Linux.
+
+# Kontrol versi terdistribusi
+
+Contoh VCS sebelumnya, termasuk CVS, Subversion (SVN), dan Perforce, menggunakan server terpusat untuk menyimpan riwayat proyek. Sentralisasi ini berarti bahwa satu server juga berpotensi menjadi titik kegagalan tunggal.
+
+Git didistribusikan, yang berarti bahwa riwayat lengkap proyek disimpan baik di klien maupun di server. Anda dapat mengedit file tanpa koneksi jaringan, memecakuinya secara lokal, dan menyinkronkan dengan server saat koneksi tersedia. Jika server mati, Anda masih memiliki salinan lokal proyek. Secara teknis, Anda bahkan tidak harus memiliki server. Perubahan dapat diteruskan dalam email atau dibagikan dengan menggunakan media yang dapat dilepas, tetapi tidak ada yang menggunakan Git dengan cara ini dalam praktiknya.
+
+# Terminologi Git
+
+Untuk memahami Git, Anda harus memahami terminologinya. Berikut adalah daftar singkat istilah yang sering digunakan pengguna Git. Jangan khawatir tentang detailnya untuk saat ini; Semua istilah ini akan menjadi akrab saat Anda mengerjakan latihan dalam modul ini.
+
+* Pohon kerja: Kumpulan direktori dan file berlapis yang berisi proyek yang sedang dikerjakan.
+* Repositori (repo): Direktori, yang terletak di tingkat atas pohon kerja, tempat Git menyimpan semua riwayat dan metadata untuk proyek. Repositori hampir selalu disebut sebagai repo. Repositori telanjang adalah repositori yang bukan bagian dari pohon yang berfungsi; Ini digunakan untuk berbagi atau mencadangkan. Repositori kosong biasanya berupa direktori dengan nama yang diakhiri dengan .git—misalnya, project.git.
+* Hash: Angka yang dihasilkan oleh fungsi hash yang mewakili konten file atau objek lain sebagai jumlah digit tetap. Git menggunakan hash yang panjangnya 160 bit. Salah satu keuntungan menggunakan hash adalah Git dapat mengetahui apakah file telah berubah dengan melakukan hash isinya dan membandingkan hasilnya dengan hash sebelumnya. Jika stempel waktu dan tanggal file diubah, tetapi hash file tidak diubah, Git tahu konten file tidak diubah.
+* Objek: Repositori Git berisi empat jenis objek, masing-masing diidentifikasi secara unik oleh hash SHA-1. Objek blob berisi file biasa. Objek pohon mewakili direktori; Ini berisi nama, hash, dan izin. Objek penerapan mewakili versi tertentu dari pohon kerja. Tag adalah nama yang dilampirkan pada komit.
+* Komitmen: Ketika digunakan sebagai kata kerja, komit berarti membuat objek komit. Tindakan ini mengambil namanya dari penerapan ke database. Ini berarti Anda melakukan perubahan yang telah Anda buat sehingga orang lain pada akhirnya dapat melihatnya juga.
+* Cabang: Cabang adalah serangkaian penerapan tertaut yang ditautkan. Komit terbaru pada cabang disebut kepala. Cabang default, yang dibuat saat Anda menginisialisasi repositori, disebut , sering dinamai dalam Git. Kepala cabang saat ini bernama . Cabang adalah fitur Git yang sangat berguna karena memungkinkan pengembang untuk bekerja secara independen (atau bersama-sama) di cabang dan kemudian menggabungkan perubahan mereka ke cabang default.mainmasterHEAD
+* Jarak jauh: Remote adalah referensi bernama ke repositori Git lain. Saat Anda membuat repositori, Git membuat jarak jauh bernama yang merupakan jarak jauh default untuk operasi dorong dan tarik.origin
+* Perintah, subperintah, dan opsi: Operasi Git dilakukan dengan menggunakan perintah seperti dan . adalah perintah, dan atau adalah subperintah. Subperintah menentukan operasi yang Anda inginkan untuk dilakukan Git. Perintah sering disertai dengan opsi, yang menggunakan tanda hubung (-) atau tanda hubung ganda (--). Misalnya.> git pushgit pullgitpushpullgit reset --hard
 
 
