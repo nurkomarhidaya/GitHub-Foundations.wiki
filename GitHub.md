@@ -12,14 +12,6 @@ Prasyarat
 
 Bayangkan Anda adalah pengembang perangkat lunak baru di sebuah perusahaan yang menulis perangkat lunak avionik untuk pesawat komersial. Kontrol kualitas sangat penting, dan pengembang bekerja dalam tim kecil menggunakan Git untuk kontrol versi. Anda pernah mendengar tentang kontrol versi, tetapi Anda belum pernah menggunakan Git, jadi Anda ingin mengejar ketinggalan!
 
-## Mengonfigurasi Git
-1. Di Cloud Shell, untuk memeriksa ulang apakah Git telah diinstal, ketik :git --version
-
-> git --version
-
-
-
-
 Anda memutuskan untuk membangun situs web yang memungkinkan Anda dan teman-teman Anda berbagi gambar kucing Anda, sehingga Anda dapat belajar Git di lingkungan yang menyenangkan sebelum membawa pengetahuan itu ke tempat kerja. Anda mulai membangun situs dengan menggunakan Git untuk melacak perubahan dan menyimpan semua file kode sumber yang dicadangkan jika server mati. Tetapi sebelum terjun langsung ke Git, Anda harus membahas dasar-dasarnya
 
 Dalam modul ini, Anda akan mendapatkan pengantar kontrol versi, dan Git. Git mungkin tampak sedikit samar pada awalnya, dan bahkan terkadang membuat frustrasi. Tetapi jika Anda mempelajarinya selangkah demi selangkah, Anda akan menemukan bahwa ada alasan mengapa Git dengan cepat menjadi sistem kontrol versi paling populer di dunia—tidak hanya untuk pengembang perangkat lunak, tetapi juga untuk tim yang menulis dokumentasi dan berkolaborasi dalam pekerjaan lain.
@@ -99,4 +91,48 @@ Fitur utama yang disediakan oleh GitHub meliputi:
 Untuk mempelajari selengkapnya tentang GitHub, lihat modul [Pengantar GitHub](https://learn.microsoft.com/en-us/training/modules/introduction-to-github) Microsoft Learn atau dokumentasi bantuan [Memulai dengan GitHub](https://docs.github.com/free-pro-team@latest/github/getting-started-with-github).
 
 Langkah selanjutnya adalah mencoba Git sendiri!
+
+# Latihan - Coba Git
+
+Sebelum Anda dapat membuat repositori pertama Anda, Anda harus memastikan bahwa Git diinstal dan dikonfigurasi. Git sudah diinstal sebelumnya dengan Azure Cloud Shell, sehingga kita dapat menggunakan Git di Cloud Shell di sebelah kanan.
+
+## Mengonfigurasi Git
+1. Di Cloud Shell, untuk memeriksa ulang apakah Git telah diinstal, ketik :git --version
+
+> git --version
+
+Anda dapat menggunakan tombol Salin untuk menyalin perintah ke clipboard. Untuk menempel, klik kanan pada baris baru di terminal Cloud Shell dan pilih Tempel, atau gunakan pintasan keyboard Shift+Sisipkan (⌘+V di macOS).
+
+2. Anda akan melihat output yang terlihat seperti contoh ini:
+
+> git version 2.7.4
+
+3. Untuk mengonfigurasi Git, Anda harus menentukan beberapa variabel global: dan . Keduanya diperlukan bagi Anda untuk melakukan komitmen.user.nameuser.email
+
+4. Tetapkan nama Anda di Cloud Shell dengan perintah berikut. Ganti dengan nama pengguna yang ingin Anda gunakan.<USER_NAME>
+
+> git config --global user.name "<USER_NAME>"
+
+5. Sekarang, gunakan perintah ini untuk membuat variabel konfigurasi, ganti dengan alamat email Anda:user.email<USER_EMAIL>
+
+> git config --global user.email "<USER_EMAIL>"
+
+6. Jalankan perintah berikut untuk memeriksa apakah perubahan Anda berhasil:
+
+> git config --list
+
+7. Konfirmasikan bahwa output menyertakan dua baris yang mirip dengan contoh berikut. Nama dan alamat email Anda akan berbeda dari yang ditampilkan dalam contoh.
+
+> user.name=User Name
+> user.email=user-name@contoso.com
+
+## Menyiapkan repositori Git Anda
+
+Git bekerja dengan memeriksa perubahan pada file dalam folder tertentu. Kita akan membuat folder untuk berfungsi sebagai pohon kerja kita (direktori proyek) dan memberi tahu Git tentang hal itu, sehingga dapat mulai melacak perubahan. Kami memberi tahu Git untuk mulai melacak perubahan dengan menginisialisasi repositori Git ke folder itu.
+
+Mulailah dengan membuat folder kosong untuk proyek Anda, lalu inisialisasi repositori Git di dalamnya.
+
+
+
+
 
