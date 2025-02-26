@@ -52,13 +52,43 @@ Git didistribusikan, yang berarti bahwa riwayat lengkap proyek disimpan baik di 
 
 Untuk memahami Git, Anda harus memahami terminologinya. Berikut adalah daftar singkat istilah yang sering digunakan pengguna Git. Jangan khawatir tentang detailnya untuk saat ini; Semua istilah ini akan menjadi akrab saat Anda mengerjakan latihan dalam modul ini.
 
-* Pohon kerja: Kumpulan direktori dan file berlapis yang berisi proyek yang sedang dikerjakan.
+* Pohon kerja (Working tree): Kumpulan direktori dan file berlapis yang berisi proyek yang sedang dikerjakan.
 * Repositori (repo): Direktori, yang terletak di tingkat atas pohon kerja, tempat Git menyimpan semua riwayat dan metadata untuk proyek. Repositori hampir selalu disebut sebagai repo. Repositori telanjang adalah repositori yang bukan bagian dari pohon yang berfungsi; Ini digunakan untuk berbagi atau mencadangkan. Repositori kosong biasanya berupa direktori dengan nama yang diakhiri dengan .git—misalnya, project.git.
 * Hash: Angka yang dihasilkan oleh fungsi hash yang mewakili konten file atau objek lain sebagai jumlah digit tetap. Git menggunakan hash yang panjangnya 160 bit. Salah satu keuntungan menggunakan hash adalah Git dapat mengetahui apakah file telah berubah dengan melakukan hash isinya dan membandingkan hasilnya dengan hash sebelumnya. Jika stempel waktu dan tanggal file diubah, tetapi hash file tidak diubah, Git tahu konten file tidak diubah.
 * Objek: Repositori Git berisi empat jenis objek, masing-masing diidentifikasi secara unik oleh hash SHA-1. Objek blob berisi file biasa. Objek pohon mewakili direktori; Ini berisi nama, hash, dan izin. Objek penerapan mewakili versi tertentu dari pohon kerja. Tag adalah nama yang dilampirkan pada komit.
-* Komitmen: Ketika digunakan sebagai kata kerja, komit berarti membuat objek komit. Tindakan ini mengambil namanya dari penerapan ke database. Ini berarti Anda melakukan perubahan yang telah Anda buat sehingga orang lain pada akhirnya dapat melihatnya juga.
-* Cabang: Cabang adalah serangkaian penerapan tertaut yang ditautkan. Komit terbaru pada cabang disebut kepala. Cabang default, yang dibuat saat Anda menginisialisasi repositori, disebut , sering dinamai dalam Git. Kepala cabang saat ini bernama . Cabang adalah fitur Git yang sangat berguna karena memungkinkan pengembang untuk bekerja secara independen (atau bersama-sama) di cabang dan kemudian menggabungkan perubahan mereka ke cabang default.mainmasterHEAD
-* Jarak jauh: Remote adalah referensi bernama ke repositori Git lain. Saat Anda membuat repositori, Git membuat jarak jauh bernama yang merupakan jarak jauh default untuk operasi dorong dan tarik.origin
-* Perintah, subperintah, dan opsi: Operasi Git dilakukan dengan menggunakan perintah seperti dan . adalah perintah, dan atau adalah subperintah. Subperintah menentukan operasi yang Anda inginkan untuk dilakukan Git. Perintah sering disertai dengan opsi, yang menggunakan tanda hubung (-) atau tanda hubung ganda (--). Misalnya.> git pushgit pullgitpushpullgit reset --hard
+* Komitmen (Commit): Ketika digunakan sebagai kata kerja, komit berarti membuat objek komit. Tindakan ini mengambil namanya dari penerapan ke database. Ini berarti Anda melakukan perubahan yang telah Anda buat sehingga orang lain pada akhirnya dapat melihatnya juga.
+* Cabang (Branch): Cabang adalah serangkaian penerapan tertaut yang ditautkan. Komit terbaru pada cabang disebut kepala. Cabang default, yang dibuat saat Anda menginisialisasi repositori, disebut , sering dinamai dalam Git. Kepala cabang saat ini bernama . Cabang adalah fitur Git yang sangat berguna karena memungkinkan pengembang untuk bekerja secara independen (atau bersama-sama) di cabang dan kemudian menggabungkan perubahan mereka ke cabang default.mainmasterHEAD
+* Jarak jauh (Remote): Remote adalah referensi bernama ke repositori Git lain. Saat Anda membuat repositori, Git membuat jarak jauh bernama yang merupakan jarak jauh default untuk operasi dorong dan tarik.origin
+* Perintah, subperintah, dan opsi (Commands, subcommands, and options): Operasi Git dilakukan dengan menggunakan perintah seperti dan . adalah perintah, dan atau adalah subperintah. Subperintah menentukan operasi yang Anda inginkan untuk dilakukan Git. Perintah sering disertai dengan opsi, yang menggunakan tanda hubung (-) atau tanda hubung ganda (--). Misalnya.> git pushgit pullgitpushpullgit reset --hard
 
+
+Istilah-istilah ini dan lainnya, seperti dan , akan lebih masuk akal dalam waktu dekat. Tetapi Anda harus memulai dari suatu tempat, dan Anda mungkin merasa terbantu untuk kembali dan meninjau glosarium istilah ini setelah Anda menyelesaikan modul.pushpull
+
+# Baris perintah Git
+
+Beberapa GUI berbeda tersedia untuk Git, termasuk GitHub Desktop. Banyak editor pemrograman, seperti Microsoft [Visual Studio Code](https://code.visualstudio.com/), juga memiliki antarmuka ke Git. Mereka semua bekerja secara berbeda dan mereka memiliki keterbatasan yang berbeda. Tak satu pun dari mereka mengimplementasikan semua fungsionalitas Git.
+
+Latihan dalam modul ini menggunakan baris perintah Git—khususnya, perintah Git yang dijalankan di Azure Cloud Shell. Namun, antarmuka baris perintah Git bekerja sama, apa pun sistem operasi yang Anda gunakan. Plus, baris perintah memungkinkan Anda memanfaatkan semua fungsionalitas Git. Pengembang yang melihat Git hanya melalui GUI kadang-kadang menemukan diri mereka dihadapkan dengan pesan kesalahan yang tidak dapat mereka selesaikan, dan mereka harus menggunakan baris perintah untuk memulai lagi.
+
+# Git dan GitHub
+
+Saat Anda bekerja dengan Git, Anda mungkin bertanya-tanya tentang perbedaan antara fitur yang ditawarkannya dan fitur yang ditawarkan di [GitHub](https://github.com/).
+
+Seperti disebutkan sebelumnya, Git adalah sistem kontrol versi terdistribusi (DVCS) yang dapat digunakan oleh beberapa pengembang dan kontributor lainnya untuk mengerjakan sebuah proyek. Ini menyediakan cara untuk bekerja dengan satu atau lebih cabang lokal dan kemudian mendorongnya ke repositori jarak jauh.
+
+GitHub adalah platform cloud yang menggunakan Git sebagai teknologi intinya. GitHub menyederhanakan proses berkolaborasi dalam proyek dan menyediakan situs web, lebih banyak alat baris perintah, dan alur keseluruhan yang dapat digunakan pengembang dan pengguna untuk bekerja sama. GitHub bertindak sebagai repositori jarak jauh yang disebutkan sebelumnya.
+
+Fitur utama yang disediakan oleh GitHub meliputi:
+* Issues
+* Discussions
+* Pull requests
+* Notifications
+* Labels
+* Actions
+* Forks
+* Projects
+
+Untuk mempelajari selengkapnya tentang GitHub, lihat modul [Pengantar GitHub](https://learn.microsoft.com/en-us/training/modules/introduction-to-github) Microsoft Learn atau dokumentasi bantuan [Memulai dengan GitHub](https://docs.github.com/free-pro-team@latest/github/getting-started-with-github).
+
+Langkah selanjutnya adalah mencoba Git sendiri!
 
