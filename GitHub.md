@@ -98,34 +98,47 @@ Sebelum Anda dapat membuat repositori pertama Anda, Anda harus memastikan bahwa 
 
 ## Mengonfigurasi Git
 1. Di Cloud Shell, untuk memeriksa ulang apakah Git telah diinstal, ketik :git --version
-
+```Bash
 > git --version
+```
 
 Anda dapat menggunakan tombol Salin untuk menyalin perintah ke clipboard. Untuk menempel, klik kanan pada baris baru di terminal Cloud Shell dan pilih Tempel, atau gunakan pintasan keyboard Shift+Sisipkan (⌘+V di macOS).
 
 2. Anda akan melihat output yang terlihat seperti contoh ini:
 
+```Bash
 > git version 2.7.4
+```
+
 
 3. Untuk mengonfigurasi Git, Anda harus menentukan beberapa variabel global: dan . Keduanya diperlukan bagi Anda untuk melakukan komitmen.user.nameuser.email
 
 4. Tetapkan nama Anda di Cloud Shell dengan perintah berikut. Ganti dengan nama pengguna yang ingin Anda gunakan.<USER_NAME>
-
-> git config --global user.name "<USER_NAME>"
+```Bash
+git config --global user.name "<USER_NAME>"
+```
 
 5. Sekarang, gunakan perintah ini untuk membuat variabel konfigurasi, ganti dengan alamat email Anda:user.email<USER_EMAIL>
 
-> git config --global user.email "<USER_EMAIL>"
+```Bash
+git config --global user.email "<USER_EMAIL>"
+```
+
 
 6. Jalankan perintah berikut untuk memeriksa apakah perubahan Anda berhasil:
 
-> git config --list
+```Bash
+git config --list
+```
+
 
 7. Konfirmasikan bahwa output menyertakan dua baris yang mirip dengan contoh berikut. Nama dan alamat email Anda akan berbeda dari yang ditampilkan dalam contoh.
 
-> user.name=User Name
+```Bash
+user.name=User Name
 
-> user.email=user-name@contoso.com
+user.email=user-name@contoso.com
+```
 
 ## Menyiapkan repositori Git Anda
 
@@ -133,7 +146,71 @@ Git bekerja dengan memeriksa perubahan pada file dalam folder tertentu. Kita aka
 
 Mulailah dengan membuat folder kosong untuk proyek Anda, lalu inisialisasi repositori Git di dalamnya.
 
+1. Buat folder bernama Cats. Folder ini akan menjadi direktori proyek, juga disebut pohon kerja. Direktori proyek adalah tempat semua file yang terkait dengan proyek Anda disimpan. Dalam latihan ini, di sinilah situs web Anda dan file yang membuat situs web dan kontennya disimpan.
+
+```Bash
+mkdir Cats
+```
+
+2. Ubah ke direktori proyek dengan menggunakan perintah:cd
+
+```Bash
+cd Cats
+```
+
+3. Sekarang, inisialisasi repositori baru Anda dan atur nama cabang default ke :main
+Jika Anda menjalankan Git versi 2.28.0 atau yang lebih baru, gunakan perintah berikut:
 
 
+```Bash
+git init --initial-branch=main
+```
+
+Atau gunakan perintah berikut:
+
+```Bash
+git init -b main
+```
+
+Untuk versi Git yang lebih lama, gunakan perintah berikut:
+
+```Bash
+git init
+git checkout -b main
+```
+
+Setelah menjalankan perintah initialize, Anda akan melihat output yang mirip dengan contoh ini:
+
+```Bash
+Initialized empty Git repository in /home/<user>/Cats/.git/
+
+Switched to a new branch 'main'
+```
+
+4. Sekarang, gunakan perintah untuk menunjukkan status pohon yang berfungsi:git status
+
+```Bash
+git status
+```
+
+Git merespons dengan output ini, yang menunjukkan bahwa itu adalah cabang saat ini. (Ini juga satu-satunya cabang.) Sejauh ini baik-baik saja.main
+
+```Bash
+On branch main
+
+ No commits yet
+
+ nothing to commit (create/copy files and use "git add" to track)
+```
+
+5. Gunakan perintah untuk menampilkan konten pohon yang berfungsi:ls
+
+```Bash
+ls -a
+```
+
+Konfirmasikan bahwa direktori berisi subdirektori bernama .git. (Menggunakan opsi dengan penting karena Linux biasanya menyembunyikan nama file dan direktori yang dimulai dengan titik.) Folder ini adalah repositori Git—direktori tempat Git menyimpan metadata dan riwayat untuk pohon kerja.-als
+
+Anda biasanya tidak melakukan apa pun dengan direktori .git secara langsung. Git memperbarui metadata di sana saat status pohon kerja berubah untuk melacak apa yang berubah dalam file Anda. Direktori ini lepas tangan untuk Anda, tetapi sangat penting bagi Git.
 
 
