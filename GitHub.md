@@ -303,24 +303,26 @@ Anda sudah mencoba perintah tersebut, tetapi perlu diingatkan oleh Anda. Gunakan
 
 Ingat, setiap perintah juga dilengkapi dengan halaman bantuannya sendiri. Anda dapat menemukan halaman bantuan ini dengan mengetik . Misalnya, memunculkan halaman yang memberi tahu Anda lebih banyak tentang perintah dan cara menggunakannya.git <command> --helpgit commit --helpgit commit
 
+![image](https://github.com/user-attachments/assets/e4ba5af7-4488-44ba-975b-dd18a1517037)
 
+## Ringkasan
+Selamat! Dalam modul ini, Anda mempelajari dasar-dasar penggunaan Git.
 
+Anda mempelajari:
 
+* Gambaran umum tentang Sistem Kontrol Versi (VCS)
+* Terminologi Git yang penting.
+* Perbedaan antara Git dan GitHub.
+* Cara mengonfigurasi Git.
+* Beberapa perintah Git dasar.
 
+Pada titik ini, Anda cukup tahu tentang Git untuk menggunakan kontrol versi sendiri pada proyek dasar. Kolaborasi dengan pengembang lain adalah tempat kontrol versi bersinar. Lihat modul lain dalam jalur pembelajaran ini untuk lebih lanjut tentang menggunakan Git dengan orang lain!
 
-```Bash
+## Sumber daya
+Jika Anda ingin menggali lebih dalam, berikut adalah sumber daya lainnya:
 
-```
-```Bash
-
-```
-
-```Bash
-
-```
-```Bash
-
-```
-```Bash
-
-```
+* Jalankan perintah dan.git help tutorialgit help tutorial-2
+* Kunjungi situs [Git Sehari-hari](https://git-scm.com/docs/everyday) atau gunakan perintah.git help everyday
+* Tinjau [sumber belajar Git dan GitHub](https://help.github.com/en/articles/git-and-github-learning-resources).
+* Tonton video [Pengantar Git Rekap.](https://www.youtube.com/watch?v=9uGS1ak_FGg%3Fazure-portal%3Dtrue)
+* Lihat [bagian dokumentasi](https://git-scm.com/doc) dari [situs web resmi Git](https://git-scm.com/).
