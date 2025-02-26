@@ -272,3 +272,55 @@ to read about a specific subcommand or concept.
 Baca berbagai opsi yang tersedia dengan Git dan perhatikan bahwa setiap perintah dilengkapi dengan halaman bantuannya sendiri, ketika Anda mulai menggali lebih dalam. Tidak semua perintah ini masuk akal, tetapi beberapa mungkin terlihat akrab jika Anda memiliki pengalaman menggunakan VCS.
 
 Dalam pelajaran berikutnya, Anda mempelajari lebih lanjut tentang perintah yang baru saja Anda coba dan dasar-dasar Git.
+
+# Perintah Git dasar
+
+Git bekerja dengan mengingat perubahan pada file Anda seolah-olah mengambil snapshot dari sistem file Anda.
+
+Kami akan membahas beberapa perintah dasar untuk mulai melacak file di repositori Anda. Kemudian, Anda akan menyimpan "snapshot" pertama Anda untuk Git untuk dibandingkan.
+
+## Status git
+Perintah Git pertama dan paling umum digunakan adalah . Anda telah menggunakannya sekali, dalam latihan sebelumnya, untuk melihat bahwa Anda telah menginisialisasi repositori Git Anda dengan benar.git status
+
+git status menampilkan status pohon yang bekerja (dan area pementasan—kita akan segera berbicara lebih lanjut tentang area pementasan). Ini memungkinkan Anda melihat perubahan mana yang saat ini sedang dilacak oleh Git, sehingga Anda dapat memutuskan apakah Anda ingin meminta Git untuk mengambil snapshot lain.
+
+## git tambah
+git add adalah perintah yang Anda gunakan untuk memberi tahu Git agar mulai melacak perubahan dalam file tertentu.
+
+Istilah teknis adalah mementaskan perubahan ini. Anda akan menggunakan untuk mementaskan perubahan untuk mempersiapkan komit. Semua perubahan dalam file yang telah ditambahkan tetapi belum dilakukan disimpan di area pementasan.git add
+
+## Komitmen Git
+Setelah Anda mementingkan beberapa perubahan untuk komit, Anda dapat menyimpan pekerjaan Anda ke rekam jepret dengan memanggil perintah.git commit
+
+Komit adalah kata kerja dan kata benda. Ini pada dasarnya memiliki arti yang sama seperti ketika Anda berkomitmen pada rencana atau melakukan perubahan pada database. Sebagai kata kerja, melakukan perubahan berarti Anda menempatkan salinan (dari file, direktori, atau "barang" lainnya) di repositori sebagai versi baru. Sebagai kata benda, penerapan adalah potongan kecil data yang memberikan identitas unik pada perubahan yang Anda terapkan. Data yang disimpan dalam komit mencakup nama penulis dan alamat email, tanggal, komentar tentang apa yang Anda lakukan (dan alasannya), tanda tangan digital opsional, dan pengidentifikasi unik dari penerapan sebelumnya.
+
+## log git
+
+Perintah ini memungkinkan Anda untuk melihat informasi tentang penerapan sebelumnya. Setiap penerapan memiliki pesan yang dilampirkan padanya (pesan komitmen), dan perintah mencetak informasi tentang komit terbaru, seperti stempel waktu, penulis, dan pesan komitmen. Perintah ini membantu Anda melacak apa yang telah Anda lakukan dan perubahan apa yang telah disimpan.git loggit log
+
+## Bantuan Git
+Anda sudah mencoba perintah tersebut, tetapi perlu diingatkan oleh Anda. Gunakan perintah ini untuk mendapatkan informasi tentang semua perintah yang telah Anda pelajari sejauh ini dengan mudah, dan banyak lagi.git help
+
+Ingat, setiap perintah juga dilengkapi dengan halaman bantuannya sendiri. Anda dapat menemukan halaman bantuan ini dengan mengetik . Misalnya, memunculkan halaman yang memberi tahu Anda lebih banyak tentang perintah dan cara menggunakannya.git <command> --helpgit commit --helpgit commit
+
+
+
+
+
+
+```Bash
+
+```
+```Bash
+
+```
+
+```Bash
+
+```
+```Bash
+
+```
+```Bash
+
+```
