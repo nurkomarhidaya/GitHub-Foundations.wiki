@@ -124,6 +124,7 @@ Anda dapat menggunakan tombol Salin untuk menyalin perintah ke clipboard. Untuk 
 7. Konfirmasikan bahwa output menyertakan dua baris yang mirip dengan contoh berikut. Nama dan alamat email Anda akan berbeda dari yang ditampilkan dalam contoh.
 
 > user.name=User Name
+
 > user.email=user-name@contoso.com
 
 ## Menyiapkan repositori Git Anda
