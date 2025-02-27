@@ -160,9 +160,36 @@ Setelah Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
 1. Setelah repositori baru Anda dibuat, tunggu sekitar 20 detik, lalu segarkan halaman. Ikuti petunjuk langkah demi langkah di README repositori baru.
 
 
+![image](https://github.com/user-attachments/assets/273d7095-4605-47af-96f6-92b356ab4f7e)
 
 
+# Ringkasan
 
+Dalam modul ini, Anda:
+
+* Mengidentifikasi fitur dasar GitHub.
+* Belajar tentang manajemen repositori.
+* Mendapatkan pemahaman tentang alur GitHub termasuk cabang, komit, dan permintaan tarik.
+* Menjelajahi fitur kolaboratif GitHub dengan meninjau masalah dan diskusi.
+* Mengenali cara mengelola pemberitahuan dan langganan GitHub Anda.
+
+Sekarang setelah Anda terbiasa dengan dasar-dasar GitHub, pelajari cara [Mengunggah proyek Anda dengan menggunakan praktik terbaik GitHub](https://learn.microsoft.com/en-us/training/modules/upload-project-github/).
+
+Pelajari lebih lanjut
+
+Berikut adalah beberapa tautan ke informasi lebih lanjut tentang topik yang kita bahas dalam modul ini.
+
+* [Siapkan Git](https://docs.github.com/get-started/quickstart/set-up-git)
+* [Dokumentasi repositori](https://docs.github.com/repositories)
+* [Membuat inti](https://docs.github.com/get-started/writing-on-github/editing-and-sharing-content-with-gists/creating-gists)
+* [Tentang wiki](https://docs.github.com/communities/documenting-your-project-with-wikis/about-wikis)
+* [Tentang cabang](https://docs.github.com/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-branches)
+* [Tentang commit](https://docs.github.com/pull-requests/committing-changes-to-your-project/creating-and-editing-commits/about-commits)
+* [Tentang permintaan pull](https://docs.github.com/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests)
+* [Tentang masalah](https://docs.github.com/issues/tracking-your-work-with-issues/about-issues)
+* [Mulai Cepat untuk Diskusi GitHub](https://docs.github.com/discussions/quickstart)
+* [Mengonfigurasi pemberitahuan](https://docs.github.com/account-and-profile/managing-subscriptions-and-notifications-on-github/setting-up-notifications/configuring-notifications)
+* [Dokumentasi Halaman GitHub](https://docs.github.com/pages)
 
 
 
