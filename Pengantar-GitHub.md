@@ -136,7 +136,90 @@ Selamat, Anda baru saja membuat file baru di repositori Anda! Anda juga telah me
 Sebelum kita meninjau cabang dan commit di unit berikutnya, mari kita tinjau dengan cepat intis, wiki, dan halaman GitHub karena mirip dengan repositori.
 
 
+## Apa itu intipati?
 
+Sekarang setelah kita memiliki pemahaman yang baik tentang repositori, kita dapat meninjau intinya. Sama halnya dengan repositori, inti adalah cara yang disederhanakan untuk berbagi cuplikan kode dengan orang lain.
+
+Setiap inti adalah repositori Git, yang dapat Anda fork dan kloning dan dibuat publik atau rahasia. Inti publik ditampilkan secara publik di mana orang dapat menelusuri yang baru saat dibuat. Inti publik juga dapat dicari. Sebaliknya, inti rahasia tidak dapat dicari, tetapi tidak sepenuhnya pribadi. Jika Anda mengirim URL inti rahasia ke teman, mereka akan dapat melihatnya.
+
+Untuk mempelajari lebih lanjut tentang intinya, lihat artikel yang ditautkan di bagian Sumber Daya kami di akhir modul ini berjudul Membuat Intis.
+
+## Apa itu wiki?
+
+Setiap repositori di GitHub.com dilengkapi dengan bagian untuk menghosting dokumentasi, yang disebut wiki. Anda dapat menggunakan wiki repositori Anda untuk membagikan konten berdurasi panjang tentang proyek Anda, seperti cara menggunakannya, bagaimana Anda mendesainnya, atau prinsip-prinsip intinya. Sementara berkas README dengan cepat memberi tahu apa yang dapat dilakukan proyek Anda, Anda dapat menggunakan wiki untuk menyediakan dokumentasi tambahan.
+
+Perlu diingat bahwa jika repositori Anda bersifat pribadi, hanya orang yang memiliki setidaknya akses baca ke repositori Anda yang akan memiliki akses ke wiki Anda.
+
+# Komponen alur GitHub
+
+Dalam unit ini, kami meninjau komponen alur GitHub berikut:
+
+* Cabang
+* Melakukan
+* Permintaan Tarik
+* Alur GitHub
+
+## Apa itu cabang?
+
+Di bagian terakhir, kami membuat file baru dan cabang baru di repositori Anda.
+
+Cabang adalah bagian penting untuk pengalaman GitHub karena di mana kita dapat membuat perubahan tanpa memengaruhi seluruh proyek yang sedang kita kerjakan.
+
+Cabang Anda adalah tempat yang aman untuk bereksperimen dengan fitur atau perbaikan baru. Jika Anda melakukan kesalahan, Anda dapat mengembalikan perubahan Anda atau mendorong lebih banyak perubahan untuk memperbaiki kesalahan tersebut. Perubahan Anda tidak akan diperbarui pada cabang default hingga Anda menggabungkan cabang Anda.
+
+Atau, Anda dapat membuat cabang baru dan memeriksanya dengan menggunakan git di terminal. Perintahnya adalah git checkout -b newBranchName
+
+## Apa itu komit
+
+Di unit sebelumnya, Anda menambahkan file baru ke dalam repositori dengan mendorong komit. Mari kita tinjau secara singkat apa itu komitmen.
+
+Komit adalah perubahan pada satu atau beberapa file di cabang. Setiap kali penerapan dibuat, itu diberi ID unik dan dilacak bersama dengan waktu dan kontributor. Komit memberikan jejak audit yang jelas bagi siapa pun yang meninjau riwayat file atau item tertaut, seperti masalah atau permintaan tarik.
+
+![image](https://github.com/user-attachments/assets/bc5d2392-1ede-4a75-b286-7fc32db5e5a2)
+
+Dalam repositori git, file dapat ada dalam beberapa status yang valid saat melalui proses kontrol versi. Status utama untuk file dalam repositori Git adalah Tidak Terlacak dan Lacak.
+
+Tidak terlacak: Status awal file ketika belum menjadi bagian dari repositori Git. Git tidak menyadari keberadaannya.
+
+Dilacak: File yang dilacak adalah file yang dipantau secara aktif oleh Git. Itu bisa berada di salah satu substatus berikut:
+
+* Unmodified: File dilacak, tetapi belum dimodifikasi sejak penerapan terakhir.
+* Dimodifikasi: File telah diubah sejak penerapan terakhir, tetapi perubahan ini belum ditahapkan untuk penerapan berikutnya.
+* Dipentaskan: File telah dimodifikasi, dan perubahan telah ditambahkan ke area pementasan (juga dikenal sebagai indeks). Perubahan ini siap untuk dilakukan.
+* Berkomitmen: File tersebut ada di database repositori. Ini mewakili versi file yang dilakukan terbaru.
+
+Status dan substatus ini penting untuk berkolaborasi dengan tim Anda untuk mengetahui di mana setiap commit berada dalam proses proyek Anda. Sekarang mari kita beralih ke pull request.
+
+## Apa itu pull request?
+
+Pull request adalah mekanisme yang digunakan untuk memberi sinyal bahwa penerapan dari satu cabang siap untuk digabungkan ke cabang lain.
+
+Anggota tim yang mengirimkan permintaan pull meminta satu atau beberapa peninjau untuk memverifikasi kode dan menyetujui penggabungan. Peninjau ini memiliki kesempatan untuk mengomentari perubahan, menambahkan perubahan mereka sendiri, atau menggunakan pull request itu sendiri untuk diskusi lebih lanjut.
+
+Setelah perubahan disetujui (jika diperlukan), cabang sumber permintaan pull (cabang perbandingan) digabungkan ke dalam cabang dasar.
+
+![image](https://github.com/user-attachments/assets/a2bc610b-475c-4714-b813-98c71c193ee3)
+
+Sekarang setelah kita mengetahui semua bahannya, mari kita tinjau alur GitHub.
+
+## Alur GitHub
+
+![image](https://github.com/user-attachments/assets/152ceadf-7e22-407a-8ba9-21903f50208c)
+
+Alur GitHub dapat didefinisikan sebagai alur kerja ringan yang memungkinkan eksperimen yang aman. Anda dapat menguji ide dan kolaborasi baru dengan tim Anda dengan menggunakan percabangan, permintaan tarik, dan penggabungan.
+
+Sekarang setelah kita mengetahui dasar-dasar GitHub, kita dapat menelusuri alur GitHub dan komponennya.
+
+1. Mulailah dengan membuat cabang sehingga perubahan, fitur, dan perbaikan yang Anda buat tidak memengaruhi cabang utama.
+2. Selanjutnya, buat perubahan. Sebaiknya sebarkan perubahan ke cabang fitur Anda sebelum bergabung ke cabang utama. Melakukannya memastikan perubahan valid di lingkungan produksi.
+3. Sekarang, buat pull request untuk meminta umpan balik dari kolaborator. Tinjauan permintaan pull sangat berharga sehingga beberapa repositori memerlukan tinjauan yang menyetujui sebelum permintaan pull dapat digabungkan.
+4. Kemudian tinjau dan terapkan umpan balik Anda dari kolaborator Anda.
+5. Setelah Anda merasa senang dengan perubahan Anda, saatnya untuk menyetujui permintaan pull Anda dan menggabungkannya ke cabang utama.
+6. Terakhir, Anda dapat menghapus cabang Anda. Menghapus cabang Anda menandakan pekerjaan Anda di cabang telah selesai dan mencegah Anda atau orang lain menggunakan cabang lama secara tidak sengaja.
+
+Itu saja, Anda telah melalui siklus alur GitHub!
+
+Mari kita beralih ke bagian berikutnya di mana kita akan membahas perbedaan antara masalah dan diskusi.
 
 
 
