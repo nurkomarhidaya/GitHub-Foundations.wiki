@@ -95,3 +95,71 @@ Setiap kategori harus memiliki nama unik, pasangan emoji, dan deskripsi terperin
 2. Pilih Mulai diskusi.
 
 Itu mencakup sedikit tentang bagaimana GitHub menginspirasi kolaborasi. Sekarang mari kita beralih ke bagaimana Anda dapat mengelola pemberitahuan, berlangganan utas, dan memulai dengan halaman GitHub.
+
+# Manajemen platform GitHub
+
+Sekarang setelah Anda mengetahui dasar-dasar platform GitHub, mari kita bahas beberapa manajemen platform.
+
+Dalam unit ini, kita akan membahas:
+* Mengelola pemberitahuan dan langganan.
+* Berlangganan utas dan menemukan utas di mana Anda disebutkan.
+* Mempublikasikan proyek atau organisasi Anda di halaman GitHub.
+
+# Mengelola pemberitahuan dan langganan
+
+Anda dapat memilih untuk menerima pembaruan berkelanjutan tentang aktivitas tertentu di GitHub.com melalui langganan. Notifikasi adalah pembaruan yang Anda terima untuk aktivitas tertentu yang Anda subscribe.
+
+# Opsi berlangganan
+
+Anda dapat memilih untuk berlangganan pemberitahuan untuk:
+* Percakapan dalam isu, pull request, atau inti tertentu.
+* CI, seperti status alur kerja di repositori yang disiapkan dengan GitHub Actions.
+* Masalah repositori, permintaan pull, rilis, peringatan keamanan, atau diskusi (jika diaktifkan).
+* Semua aktivitas dalam repositori.
+
+Dalam beberapa kasus, Anda secara otomatis berlangganan percakapan di GitHub. Contohnya termasuk membuka permintaan pull atau masalah, mengomentari utas, atau ditugaskan ke masalah atau permintaan tarik.
+
+Jika tidak lagi tertarik dengan percakapan, Anda dapat berhenti berlangganan, berhenti menonton, atau menyesuaikan jenis pemberitahuan yang akan Anda terima di masa mendatang.
+
+Jika Anda tertarik dengan masalah yang menyebutkan pengguna tertentu, Anda dapat menggunakan sebutan: sebagai penentu untuk menemukan masalah spesifik tersebut.
+
+# Apa itu Halaman GitHub?
+
+Untuk melengkapi perjalanan GitHub kita, mari kita tangani halaman GitHub. Anda dapat menggunakan GitHub Pages untuk mempublikasikan dan meng-host situs web tentang diri Anda, organisasi Anda, atau proyek Anda langsung dari repositori di GitHub.com.
+
+GitHub Pages adalah layanan hosting situs statis yang mengambil file HTML, CSS, dan JavaScript langsung dari repositori di GitHub. Secara opsional, Anda dapat menjalankan file melalui proses build dan menerbitkan situs web. Edit dan dorong perubahan Anda, dan proyek Anda ditayangkan untuk publik dengan cara yang terorganisir secara visual.
+
+Selanjutnya, kita akan membahas latihan untuk membantu Anda memulai dengan GitHub. Dalam latihan berikutnya, Anda akan:
+
+* Buat repositori baru.
+* Buat cabang baru.
+* Menerapkan file.
+* Buka permintaan pull.
+* Dan gabungkan permintaan pull.
+
+# Latihan - Tur berpemandu GitHub
+
+Latihan ini memeriksa pengetahuan Anda tentang fitur utama GitHub, termasuk menerapkan cabang, menerapkan file, membuka permintaan pull, dan menggabungkan permintaan pull.
+
+## Persiapan
+
+Saat Anda memilih tombol Mulai latihan di GitHub di bawah ini, Anda akan diarahkan ke repositori templat GitHub publik yang meminta Anda untuk menyelesaikan serangkaian tantangan kecil.
+
+Setelah Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
+* Pemeriksaan pengetahuan cepat.
+* Ringkasan dari apa yang telah Anda pelajari.
+* Lencana untuk menyelesaikan modul ini.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
