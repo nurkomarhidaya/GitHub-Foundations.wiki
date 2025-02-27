@@ -150,6 +150,15 @@ Setelah Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
 * Ringkasan dari apa yang telah Anda pelajari.
 * Lencana untuk menyelesaikan modul ini.
 
+> https://github.com/skills/introduction-to-github
+
+1. Klik kanan Mulai kursus dan buka tautan di tab baru.
+1. Di tab baru, sebagian besar perintah akan secara otomatis diisi untuk Anda.
+*  Untuk pemilik, pilih akun pribadi Anda atau organisasi untuk menghosting repositori.
+*  Sebaiknya buat repositori publik, karena repositori privat akan [menggunakan menit Tindakan](https://docs.github.com/en/billing/managing-billing-for-github-actions/about-billing-for-github-actions).
+*  Gulir ke bawah dan klik tombol Buat repositori di bagian bawah formulir.
+1. Setelah repositori baru Anda dibuat, tunggu sekitar 20 detik, lalu segarkan halaman. Ikuti petunjuk langkah demi langkah di README repositori baru.
+
 
 
 
