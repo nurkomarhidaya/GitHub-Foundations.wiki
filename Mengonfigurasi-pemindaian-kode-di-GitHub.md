@@ -176,4 +176,89 @@ runs:
   main: '../lib/upload-sarif-action.js'
 ```
 
+Setiap kali hasil pemindaian kode baru diunggah, hasilnya diproses dan pemberitahuan ditambahkan ke repositori. GitHub menggunakan properti dalam file SARIF untuk menampilkan pemberitahuan. Misalnya, untuk mencegah pemberitahuan duplikat untuk masalah yang sama, pemindaian kode menggunakan sidik jari untuk mencocokkan hasil di berbagai eksekusi sehingga hanya muncul sekali dalam eksekusi terbaru untuk cabang yang dipilih. File SARIF yang dibuat oleh alur kerja analisis CodeQL menyertakan data sidik jari ini di lapangan. Jika Anda mengunggah file SARIF menggunakan tindakan dan data ini hilang, GitHub mencoba mengisi bidang dari file sumber.partialFingerprintsupload-sarifpartialFingerprints
+
+Jika file SARIF Anda tidak menyertakan , tindakan akan menghitung bidang untuk Anda dan mencoba mencegah peringatan duplikat. GitHub hanya dapat membuat ketika repositori berisi file SARIF dan kode sumber yang digunakan dalam analisis statis.partialFingerprintsupload-sarifpartialFingerprintspartialFingerprints
+
+Upload SARIF mendukung maksimal 5000 hasil per upload. Hasil apa pun yang melebihi batas ini akan diabaikan. Jika alat menghasilkan terlalu banyak hasil, Anda harus memperbarui konfigurasi untuk berfokus pada hasil untuk aturan atau kueri yang paling penting.
+
+Untuk setiap upload, upload SARIF mendukung ukuran maksimum 10 MB untuk file SARIF yang dikompresi gzip. Setiap upload yang melebihi batas ini akan ditolak. Jika file SARIF Anda terlalu besar karena berisi terlalu banyak hasil, Anda harus memperbarui konfigurasi untuk fokus pada hasil untuk aturan atau kueri yang paling penting.
+
+## Unggah file SARIF yang dihasilkan di luar repositori Anda
+
+Anda juga dapat membuat alur kerja baru yang mengunggah file SARIF setelah Anda menerapkannya ke repositori Anda. Ini berguna ketika file SARIF dibuat sebagai artefak di luar repositori Anda.
+
+Dalam contoh berikut, alur kerja berjalan setiap kali penerapan didorong ke repositori. Tindakan menggunakan properti untuk menentukan apakah perubahan telah terjadi.partialFingerprints
+
+Selain berjalan saat penerapan didorong, alur kerja dijadwalkan untuk berjalan sekali seminggu. Alur kerja ini mengunggah file yang terletak di akar repositori. Anda juga dapat memodifikasi alur kerja ini untuk mengunggah direktori file SARIF. Misalnya, Anda dapat menempatkan semua file SARIF di direktori di akar repositori Anda yang dipanggil dan mengatur parameter input tindakan ke .results.sarifsarif-outputsarif_filesarif-output
+
+```
+name: "Upload SARIF"
+
+// Run workflow each time code is pushed to your repository and on a schedule. 
+//The scheduled workflow runs every Thursday at 15:45 UTC.
+
+on:
+  push:
+  schedule:
+    - cron: '45 15 * * 4'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+  steps:
+    # This step checks out a copy of your repository.
+    - name: Checkout repository
+      uses: actions/checkout@v2
+    - name: Upload SARIF file
+      uses: github/codeql-action/upload-sarif@v1
+      with:
+        # Path to SARIF file relative to the root of the repository
+        sarif_file: results.sarif
+
+```
+## Mengunggah file SARIF yang dihasilkan sebagai bagian dari alur kerja CI
+
+Jika Anda membuat file SARIF pihak ketiga sebagai bagian dari alur kerja integrasi berkelanjutan (CI), Anda dapat menambahkan tindakan sebagai langkah setelah menjalankan pengujian CI. Jika Anda belum memiliki alur kerja CI, Anda dapat membuatnya menggunakan alur kerja awal di repositori https://github.com/actions/starter-workflows.upload-sarif
+
+Dalam contoh ini, alur kerja berjalan setiap kali penerapan didorong ke repositori. Tindakan menggunakan properti untuk menentukan apakah perubahan telah terjadi. Selain berjalan saat penerapan didorong, alur kerja dijadwalkan untuk berjalan sekali seminggu.partialFingerprints
+
+Contoh ini menunjukkan alat analisis statis ESLint sebagai langkah dalam alur kerja. Langkah ini menjalankan alat ESLint dan mengeluarkan file. Alur kerja kemudian mengunggah file ke GitHub menggunakan tindakan.Run ESLintresults.sarifresults.sarifupload-sarif
+
+```
+```
+  name: "ESLint analysis"
+
+// Run workflow each time code is pushed to your repository and on a schedule.
+// The scheduled workflow runs every Wednesday at 15:45 UTC.
+on:
+  push:
+  schedule:
+    - cron: '45 15 * * 3'
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      security-events: write
+    steps:
+      - uses: actions/checkout@v2
+      - name: Run npm install
+        run: npm install
+      // Runs the ESlint code analysis
+      - name: Run ESLint
+        // eslint exits 1 if it finds anything to report
+        run: node_modules/.bin/eslint build docs lib script spec-main -f node_modules/@microsoft/eslint-formatter-sarif/sarif.js -o results.sarif || true
+      // Uploads results.sarif to GitHub repository using the upload-sarif action
+      - uses: github/codeql-action/upload-sarif@v1
+        with:
+          // Path to SARIF file relative to the root of the repository
+          sarif_file: results.sarif
+  ```
+```
+
+
+
 
