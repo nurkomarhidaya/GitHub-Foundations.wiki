@@ -203,10 +203,21 @@ Paket Anda mungkin disertakan dengan jumlah produk berbasis penggunaan. Misalnya
 
 # Pemeriksaan pengetahuan
 
+![image](https://github.com/user-attachments/assets/239c8a69-c425-4609-a9f7-5d51b2007fba)
 
+# Ringkasan
+Dalam modul ini, Anda mempelajari:
 
+* Berbagai jenis akun GitHub: Pribadi, Organisasi, dan Perusahaan.
+* Paket GitHub: GitHub Free untuk akun dan organisasi pribadi, GitHub Pro untuk akun pribadi, GitHub Team, dan GitHub Enterprise.
+* Fitur yang terkait dengan mengakses GitHub di GitHub Mobile dan GitHub Desktop.
+* Gambaran singkat tentang penagihan dan pembayaran GitHub.
 
+Pemahaman Anda tentang platform produk GitHub, akun, paket, cara mengakses GitHub, dan berbagai opsi penagihan membantu Anda mengoptimalkan penggunaannya dalam organisasi Anda.
 
-
+# Bacaan lebih lanjut
+* [Paket GitHub](https://docs.github.com/en/get-started/learning-about-github/githubs-plans)
+* [Penagihan dan pembayaran GitHub](https://docs.github.com/en/enterprise-cloud@latest/billing)
+* [Mengelola lisensi Anda untuk GitHub Enterprise](https://docs.github.com/enterprise-server@3.8/billing/managing-your-license-for-github-enterprise)
 
 
