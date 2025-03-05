@@ -372,5 +372,20 @@ Latihan ini merupakan tantangan berdasarkan konten yang tercakup dalam modul ini
 * Ringkasan dari apa yang telah Anda pelajari
 * Lencana untuk menyelesaikan modul ini
 
+# Aktifkan CodeQL untuk mengamankan kode sumber Anda
 
+Memastikan keamanan kode sumber aplikasi adalah langkah penting dalam pengembangan perangkat lunak modern. Dalam kursus Keterampilan GitHub ini, Anda akan belajar menggunakan pemindaian kode GitHub untuk mengidentifikasi, menyelesaikan, dan mencegah pola pengkodean yang tidak aman.
 
+## Selamat datang
+
+Selamat datang di "Pengantar CodeQL"! 👋
+
+Dalam kursus ini, kita akan mengeksplorasi menggunakan pemindaian kode GitHub, yang didukung oleh [CodeQL,](https://codeql.github.com/) untuk mengidentifikasi praktik pengkodean umum yang dapat menyebabkan kerentanan keamanan. Selama kursus ini, kami akan mengaktifkan pemindaian kode di repositori Anda untuk mengidentifikasi, memperbaiki, dan mencegah kerentanan.
+
+Pemindaian kode adalah bagian dari rangkaian produk [GitHub Advanced Security (GHAS).](https://docs.github.com/en/get-started/learning-about-github/about-github-advanced-security) Semua fitur Advanced Security 100% gratis untuk repositori publik open source.
+
+* Untuk siapa ini: Pengembang, insinyur keamanan, pengelola sumber terbuka.
+* Yang akan Anda pelajari: Kami akan menunjukkan kepada Anda cara mengaktifkan pemindaian kode dan mengidentifikasi kerentanan injeksi SQL dengan CodeQL.
+* Apa yang akan Anda buat: Alur pengembangan perangkat lunak aman yang memungkinkan Anda mengidentifikasi dan mencegah kerentanan keamanan baru diperkenalkan ke dalam kode produksi Anda.
+* Prasyarat: Dalam kursus ini, Anda memerlukan pengetahuan dasar tentang konsep GitHub seperti permintaan pull, GitHub Actions, dan kode sumber. Anda juga harus terbiasa dengan konsep Pengujian Keamanan Aplikasi Statis (SAST). Jangan khawatir, kami akan mendemistifikasi bagian-bagian yang kompleks untuk Anda 🙂.
+* Berapa lama: Kursus ini terdiri dari empat langkah dan membutuhkan waktu kurang dari 30 menit untuk menyelesaikannya.
