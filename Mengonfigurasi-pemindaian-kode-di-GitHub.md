@@ -257,6 +257,108 @@ jobs:
           sarif_file: results.sarif
 ```
 
+# Mengonfigurasi pemindaian kode
+
+Anda dapat mengonfigurasi cara GitHub memindai kode dalam proyek Anda untuk kerentanan dan kesalahan. Saat Anda memilih konfigurasi Anda sendiri, Anda menghemat waktu dan memutuskan frekuensi pemindaian kode terbaik untuk proyek Anda. Dalam unit ini, Anda akan mempelajari dasar-dasar konfigurasi pemindaian kode. Anda juga akan mempelajari cara mengonfigurasi frekuensi pemindaian dan menjadwalkannya agar paling sesuai dengan kebutuhan repositori dan pengembangan Anda.
+
+Seperti yang telah kita bahas di unit sebelumnya, Anda dapat menjalankan pemindaian kode di GitHub, menggunakan GitHub Actions, atau dari sistem integrasi berkelanjutan (CI) Anda. Memilih opsi Penyiapan lanjutan di GitHub menghasilkan file alur kerja yang dapat disesuaikan yang kemudian dapat Anda terapkan langsung ke repositori Anda. Anda biasanya tidak perlu mengedit alur kerja ini. Namun, jika perlu, Anda dapat menyesuaikan beberapa pengaturan.
+
+Misalnya, Anda dapat mengedit alur kerja analisis CodeQL GitHub untuk menentukan frekuensi pemindaian, bahasa atau direktori yang akan dipindai, dan apa yang dicari oleh pemindaian kode CodeQL dalam kode Anda. Anda mungkin juga perlu mengedit alur kerja analisis CodeQL jika Anda menggunakan serangkaian perintah tertentu untuk mengkompilasi kode Anda. Analisis CodeQL hanyalah salah satu jenis pemindaian kode yang dapat Anda lakukan di GitHub. GitHub Marketplace berisi beberapa alur kerja pemindaian kode lainnya.
+
+## Beralih dari Default ke Pengaturan Pemindaian Kode Lanjutan
+
+Jika Anda sudah memiliki repositori yang disiapkan untuk menggunakan pemindaian kode menggunakan metode penyiapan default, Anda dapat beralih ke menggunakan Penyiapan lanjutan di pengaturan. Arahkan ke bagian Pemindaian kode di bawah Pengaturan > Keamanan dan analisis kode, lalu pilih ikon luapan tiga titik (...). Di menu drop-down, pilih Beralih ke lanjutan, lalu ikuti petunjuk untuk menonaktifkan CodeQL dan aktifkan kembali dengan file alur kerja yang dihasilkan penyiapan lanjutan.
+
+# Mengedit alur kerja pemindaian kode
+
+GitHub menyimpan file alur kerja di direktori .github/workflows repositori Anda. Anda dapat menemukan alur kerja yang telah Anda tambahkan dengan mencari nama filenya. Misalnya, secara default, file alur kerja untuk pemindaian kode CodeQL disebut codeql-analysis.yml.
+
+Ikuti langkah-langkah berikut untuk mengedit file alur kerja:
+
+1. Untuk membuka editor alur kerja, pilih ikon Edit di sudut kanan atas tampilan file.
+
+![image](https://github.com/user-attachments/assets/94550bc1-02a6-449f-aa30-4f3869f40a6b)
+
+
+2. Lakukan pengeditan Anda.
+3. Setelah Anda mengedit file, pilih Terapkan perubahan dan lengkapi formulir Terapkan perubahan. Anda dapat memilih untuk melakukan commit langsung ke cabang saat ini, atau membuat cabang baru dan memulai pull request.
+
+![image](https://github.com/user-attachments/assets/7cb5e73c-7718-4952-9b5c-ae260933e120)
+
+Tinjau bagian berikut untuk beberapa opsi konfigurasi pemindaian kode umum.
+
+# Mengonfigurasi frekuensi
+
+Pengeditan umum pada file alur kerja adalah menyesuaikan frekuensi pemindaian kode terjadi. Anda dapat mengonfigurasi alur kerja analisis CodeQL untuk memindai kode sesuai jadwal atau ketika peristiwa tertentu terjadi di repositori. Anda juga dapat mengedit file alur kerja untuk memindai kode saat seseorang mendorong perubahan, dan setiap kali permintaan pull dibuat. Menyesuaikan frekuensi ini mencegah pengembang memasukkan kerentanan dan kesalahan baru ke dalam kode. Memindai kode sesuai jadwal memberi tahu Anda tentang kerentanan dan kesalahan terbaru yang ditemukan GitHub, peneliti keamanan, dan komunitas. Bahkan ketika pengembang tidak secara aktif memelihara repositori.
+
+## Pindai saat Push
+Secara default, alur kerja analisis CodeQL menggunakan peristiwa untuk memicu pemindaian kode pada setiap dorongan ke cabang default repositori dan cabang yang dilindungi. Agar pemindaian kode dipicu pada cabang tertentu, alur kerja harus ada di cabang tersebut. Jika Anda memindai push, hasilnya muncul di tab Keamanan untuk repositori Anda.on:push
+
+Selain itu, ketika pemindaian mengembalikan hasil yang dapat dipetakan ke permintaan pull terbuka, pemberitahuan ini secara otomatis muncul pada permintaan pull di tempat yang sama dengan pemberitahuan permintaan pull lainnya. Pemberitahuan diidentifikasi dengan membandingkan analisis kepala cabang yang ada dengan analisis untuk cabang target.on:push
+
+## Pindai di PR
+
+Alur kerja analisis CodeQL default menggunakan peristiwa untuk memicu pemindaian kode pada permintaan pull yang ditargetkan terhadap cabang default. Jika permintaan pull berasal dari fork privat, peristiwa hanya dipicu jika Anda telah memilih opsi "Jalankan alur kerja dari permintaan pull fork" di pengaturan repositori. Jika Anda memindai permintaan pull, hasilnya muncul sebagai pemberitahuan dalam pemeriksaan permintaan tarik.pull_requestpull_request
+
+Jika Anda menggunakan pemicu, yang dikonfigurasi untuk memindai penerapan penggabungan permintaan pull daripada penerapan kepala, ini menghasilkan hasil yang lebih efisien dan akurat daripada memindai kepala cabang pada setiap push. Namun, jika Anda menggunakan sistem CI/CD yang tidak dapat dikonfigurasi untuk memicu permintaan pull, Anda masih dapat menggunakan pemicu sehingga pemindaian kode memetakan hasilnya untuk membuka permintaan pull di cabang dan menambahkan pemberitahuan sebagai anotasi pada permintaan pull.pull_requeston:push
+
+# Tentukan tingkat keparahan yang menyebabkan kegagalan pemeriksaan permintaan pull
+
+Secara default, hanya pemberitahuan dengan tingkat keparahan atau tingkat keparahan keamanan atau menyebabkan kegagalan pemeriksaan permintaan tarik. Kegagalan permintaan tarik tidak menghentikan pemindaian kode, tetapi mewakili pemblokir saat mencoba menggabungkan kode. Anda dapat menemukan daftar kegagalan permintaan pull di tab Pemberitahuan pemindaian kode di bawah Keamanan repositori Anda. Dalam pengaturan repositori Anda, Anda dapat mengubah tingkat keparahan pemberitahuan dan tingkat keparahan keamanan yang menyebabkan kegagalan pemeriksaan permintaan pull.ErrorCriticalHigh
+
+1. Di GitHub.com, navigasikan ke halaman utama repositori. Di bawah nama repositori Anda, pilih Pengaturan.
+
+![image](https://github.com/user-attachments/assets/07429a5d-d88c-46ac-9fcd-af8f7d613528)
+
+2. Di bilah sisi kiri, pilih Keamanan dan analisis kode.
+
+![image](https://github.com/user-attachments/assets/8772bf1b-b4f2-4a6b-97a8-a97f0357a691)
+
+3. Di bagian Pemindaian kode di bawah Aturan perlindungan, gunakan menu drop-down untuk memilih tingkat keparahan yang ingin Anda picu kegagalan pemeriksaan permintaan pull.
+
+![image](https://github.com/user-attachments/assets/372e7eec-fc4f-4344-9cc4-283e608d7e96)
+
+# Hindari pemindaian permintaan pull yang tidak perlu
+
+Anda mungkin ingin menghindari pemindaian kode yang dipicu pada permintaan pull tertentu yang ditargetkan terhadap cabang default, terlepas dari file mana yang telah diubah. Anda dapat mengonfigurasi pengaturan ini dengan menentukan atau dalam alur kerja pemindaian kode. Misalnya, jika satu-satunya perubahan dalam permintaan pull adalah pada file dengan ekstensi file atau Anda dapat menggunakan array berikut.on:pull_request:paths-ignoreon:pull_request:paths.md.txtpaths-ignore
+
+```
+on:
+   push:
+      branches: [main, protected]
+   pull_request:
+      branches: [main]
+      paths-ignore:
+         - '**/*.md'
+         - '**/*.txt'
+```
+
+# Sesuaikan jadwal pemindaian
+
+Jika Anda menggunakan alur kerja analisis CodeQL default, alur kerja memindai kode di repositori Anda seminggu sekali pada hari dan waktu yang dibuat secara acak, selain pemindaian yang dipicu oleh peristiwa. Untuk menyesuaikan jadwal ini, edit nilai dalam alur kerja.cron
+
+Contoh berikut menunjukkan alur kerja analisis CodeQL untuk repositori dengan cabang default yang disebut dan satu cabang yang dilindungi yang disebut :mainprotected
+
+```
+on:
+   push:
+      branches: [main, protected]
+   pull_request:
+      branches: [main]
+   schedule:
+      - cron: '20 14 * * 1'
+```
+
+Alur kerja ini memindai:
+* Setiap dorongan ke cabang default dan cabang yang dilindungi
+* Setiap permintaan pull ke cabang default
+* Cabang default setiap hari Senin pukul 14:20 UTC
+
+
+
+
+
+
 
 
 
