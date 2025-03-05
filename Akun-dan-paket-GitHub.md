@@ -124,6 +124,42 @@ Mari kita bahas fitur tambahan di GitHub Team yang membantu kolaborasi tim:
 * Grafik wawasan repositori untuk pulsa, kontributor, lalu lintas, komit, frekuensi kode, jaringan, dan fork
 * Opsi untuk mengaktifkan atau menonaktifkan GitHub Codespaces
 
+## Perusahaan GitHub
+Akun GitHub Enterprise menikmati tingkat dukungan yang lebih besar dan kontrol keamanan, kepatuhan, dan penyebaran ekstra.
+
+Anda dapat membuat satu atau beberapa akun perusahaan dengan mendaftar untuk produk GitHub Enterprise berbayar. Saat membuat akun perusahaan, Anda diberi peran pemilik perusahaan. Sebagai pemilik perusahaan, Anda dapat menambahkan dan menghapus organisasi ke dan dari akun perusahaan. Anda dapat mengelola administrator lain, menerapkan kebijakan keamanan di seluruh organisasi, dan sebagainya.
+
+Selain fitur yang tersedia dengan GitHub Team, GitHub Enterprise mencakup:
+
+* Dukungan GitHub Enterprise
+* Kontrol keamanan, kepatuhan, dan penerapan yang lebih banyak
+* Autentikasi dengan akses menyeluruh bahasa markup pernyataan keamanan (SAML)
+* Akses provisi dengan SAML atau Sistem untuk Manajemen Identitas Lintas domain (SCIM)
+* Aturan perlindungan penyebaran dengan GitHub Actions untuk repositori pribadi atau internal Koneksi GitHub
+* Opsi untuk membeli GitHub Advanced Security
+
+
+## Opsi GitHub Enterprise
+
+Ada dua opsi GitHub Enterprise yang berbeda:
+* Server Perusahaan GitHub
+* Awan Perusahaan GitHub
+
+Perbedaan signifikan antara GitHub Enterprise Server (GHES) dan GitHub Enterprise Cloud adalah bahwa GHES adalah solusi yang dihosting sendiri yang memungkinkan organisasi memiliki kendali penuh atas infrastruktur mereka.
+
+Perbedaan lain antara GHES dan GitHub Enterprise Cloud adalah bahwa GitHub Enterprise Cloud menyertakan peningkatan dramatis dalam menit GitHub Actions dan penyimpanan Paket GitHub.
+
+Berikut adalah fitur tambahan GitHub Enterprise Cloud:
+* 50.000 menit GitHub Actions per bulan
+* Penyimpanan Paket GitHub 50 GB
+* Perjanjian tingkat layanan untuk waktu aktif bulanan 99,9%
+* Opsi untuk mengelola kebijakan dan penagihan secara terpusat untuk beberapa organisasi GitHub.com dengan akun perusahaan
+* Opsi untuk menyediakan dan mengelola akun pengguna untuk developer Anda, dengan menggunakan Enterprise Managed Users
+
+
+
+
+
 
 
 
