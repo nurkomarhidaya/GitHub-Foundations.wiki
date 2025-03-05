@@ -156,8 +156,52 @@ Berikut adalah fitur tambahan GitHub Enterprise Cloud:
 * Opsi untuk mengelola kebijakan dan penagihan secara terpusat untuk beberapa organisasi GitHub.com dengan akun perusahaan
 * Opsi untuk menyediakan dan mengelola akun pengguna untuk developer Anda, dengan menggunakan Enterprise Managed Users
 
+# GitHub Mobile dan GitHub Desktop
 
+Ada beberapa cara untuk mengakses akun GitHub Anda selain github.com. GitHub Mobile dan GitHub Desktop memungkinkan Anda memiliki pengalaman yang mulus saat mengakses akun Anda saat bepergian.
 
+Mari kita tinjau secara singkat GitHub Desktop dan GitHub Mobile dan fitur-fiturnya.
+
+## GitHub Seluler
+
+GitHub Mobile memberi Anda cara untuk melakukan pekerjaan berdampak tinggi di GitHub dengan cepat dan dari mana saja. GitHub Mobile adalah cara yang aman dan terjamin untuk mengakses data GitHub Anda melalui aplikasi klien pihak pertama yang tepercaya.
+
+Dengan GitHub Mobile Anda dapat:
+* Kelola, triase, dan hapus notifikasi dari github.com.
+* Baca, tinjau, dan berkolaborasi dalam masalah dan permintaan pull.
+* Edit file dalam permintaan pull.
+* Cari, telusuri, dan berinteraksi dengan pengguna, repositori, dan organisasi.
+* Terima pemberitahuan push saat seseorang menyebutkan nama pengguna Anda.
+* Jadwalkan pemberitahuan push Anda untuk jam khusus tertentu.
+* Amankan akun GitHub.com Anda dengan autentikasi dua faktor.
+* Verifikasi upaya login Anda di perangkat yang tidak dikenal.
+
+## GitHub Desktop
+
+GitHub Desktop adalah aplikasi perangkat lunak sumber terbuka dan berdiri sendiri yang memungkinkan Anda menjadi lebih produktif. Ini memfasilitasi kolaborasi antara Anda dan tim Anda dan berbagi praktik terbaik Git dan GitHub dalam tim Anda.
+
+Berikut adalah beberapa dari banyak hal yang dapat Anda lakukan dengan GitHub Desktop:
+
+* Tambahkan dan kloning repositori.
+* Tambahkan perubahan ke komit Anda secara interaktif.
+* Tambahkan rekan penulis dengan cepat ke komit Anda.
+* Lihat cabang dengan permintaan pull dan lihat status CI.
+* Bandingkan gambar yang diubah.
+
+# Penagihan GitHub
+
+Sekarang mari kita tinjau penagihan dan pembayaran untuk akun GitHub Anda.
+
+GitHub menagih secara terpisah untuk setiap akun. Anda menerima tagihan terpisah untuk akun pribadi Anda dan untuk setiap organisasi atau akun perusahaan yang Anda miliki.
+
+Tagihan untuk setiap akun adalah kombinasi biaya untuk langganan Anda dan tagihan berbasis penggunaan.
+
+* Langganan mencakup paket akun Anda, seperti GitHub Pro atau GitHub Team, dan produk berbayar yang memiliki biaya bulanan yang konsisten, seperti GitHub Copilot dan aplikasi dari GitHub Marketplace.
+* Penagihan berbasis penggunaan berlaku ketika biaya produk berbayar bergantung pada seberapa banyak Anda menggunakan produk tersebut. Misalnya, biaya GitHub Actions bergantung pada berapa menit yang dihabiskan pekerjaan Anda untuk berjalan dan berapa banyak penyimpanan yang digunakan artefak Anda.
+
+Paket Anda mungkin disertakan dengan jumlah produk berbasis penggunaan. Misalnya, dengan GitHub Pro, akun pribadi Anda mendapatkan 3.000 menit penggunaan GitHub Actions secara gratis setiap bulan. Anda dapat mengontrol penggunaan di luar jumlah yang disertakan dengan menetapkan batas pengeluaran.
+
+# Pemeriksaan pengetahuan
 
 
 
