@@ -355,10 +355,22 @@ Alur kerja ini memindai:
 * Cabang default setiap hari Senin pukul 14:20 UTC
 
 
+# Mengonfigurasi latihan pemindaian kode
 
+Latihan ini memeriksa pengetahuan Anda tentang mengonfigurasi pemindaian kode untuk repositori Anda.Latihan GitHub ini dinilai secara otomatis setelah Anda mencoba solusi untuk tantangan tersebut. Hasil tindakan Anda, serta umpan balik yang bermanfaat, disediakan secara real-time dalam log alur kerja.Berikut adalah beberapa tips bermanfaat sebelum Anda memulai latihan:grade-learner
 
+* Baca bagian Tentang latihan ini di README repositori latihan untuk memahami cara kerja latihan.
+* Ikuti langkah-langkah yang disediakan di bagian Instruksi untuk berhasil menyelesaikan latihan.
+* Untuk melihat hasil latihan Anda, navigasikan ke tab Tindakan repositori kloning Anda dan klik eksekusi terbaru pada alur kerja Penilaian.
+* Terjebak pada apa yang harus dilakukan? Kunjungi kembali konten di unit terakhir atau lihat bagian Sumber daya yang berguna di README repositori latihan untuk beberapa sumber daya tambahan.​
 
+Skrip penilaian ada di bawah . Anda tidak perlu memodifikasi alur kerja ini untuk menyelesaikan latihan ini. Mengubah konten dalam alur kerja ini dapat merusak kemampuan latihan untuk memvalidasi tindakan Anda, memberikan umpan balik, atau menilai hasil..github/workflows/grading.yml
 
+Latihan ini merupakan tantangan berdasarkan konten yang tercakup dalam modul ini. Mungkin perlu beberapa upaya untuk menyelesaikan latihan. Anda dapat mengunjungi kembali konten sebelumnya dalam modul ini, atau menavigasi ke beberapa sumber daya tambahan yang disediakan sebanyak yang Anda inginkan untuk menemukan solusinya.​Setelah Anda menyelesaikan latihan di GitHub, kembali ke sini untuk:
+
+* Pemeriksaan pengetahuan cepat
+* Ringkasan dari apa yang telah Anda pelajari
+* Lencana untuk menyelesaikan modul ini
 
 
 
