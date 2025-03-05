@@ -228,7 +228,6 @@ Dalam contoh ini, alur kerja berjalan setiap kali penerapan didorong ke reposito
 Contoh ini menunjukkan alat analisis statis ESLint sebagai langkah dalam alur kerja. Langkah ini menjalankan alat ESLint dan mengeluarkan file. Alur kerja kemudian mengunggah file ke GitHub menggunakan tindakan.Run ESLintresults.sarifresults.sarifupload-sarif
 
 ```
-```
   name: "ESLint analysis"
 
 // Run workflow each time code is pushed to your repository and on a schedule.
@@ -256,7 +255,6 @@ jobs:
         with:
           // Path to SARIF file relative to the root of the repository
           sarif_file: results.sarif
-  ```
 ```
 
 
