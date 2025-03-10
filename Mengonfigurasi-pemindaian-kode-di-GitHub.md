@@ -389,3 +389,16 @@ Pemindaian kode adalah bagian dari rangkaian produk [GitHub Advanced Security (G
 * Apa yang akan Anda buat: Alur pengembangan perangkat lunak aman yang memungkinkan Anda mengidentifikasi dan mencegah kerentanan keamanan baru diperkenalkan ke dalam kode produksi Anda.
 * Prasyarat: Dalam kursus ini, Anda memerlukan pengetahuan dasar tentang konsep GitHub seperti permintaan pull, GitHub Actions, dan kode sumber. Anda juga harus terbiasa dengan konsep Pengujian Keamanan Aplikasi Statis (SAST). Jangan khawatir, kami akan mendemistifikasi bagian-bagian yang kompleks untuk Anda 🙂.
 * Berapa lama: Kursus ini terdiri dari empat langkah dan membutuhkan waktu kurang dari 30 menit untuk menyelesaikannya.
+
+## Ringkasan
+
+Dalam modul ini, Anda mempelajari cara mengaktifkan dan mengonfigurasi pemindaian kode untuk repositori Anda. Pemindaian kode bekerja dengan tindakan GitHub CodeQL terintegrasi atau dengan alat pihak ketiga. Anda dapat menjadwalkan atau memicunya berdasarkan peristiwa tertentu, menghemat waktu dan memastikan kode Anda tetap bebas dari kesalahan dan kerentanan keamanan. Tanpa pemindaian kode, Anda perlu memverifikasi basis kode secara manual, yang dapat memakan banyak waktu dan memiliki potensi kesalahan yang lebih tinggi. Pemindaian kode memperingatkan Anda tentang masalah apa pun dan memungkinkan Anda meninjau masalah ini di satu lokasi.
+
+## Pelajari lebih lanjut
+Berikut adalah beberapa tautan ke informasi selengkapnya tentang pemindaian kode:
+
+* [Pelajari selengkapnya tentang Keamanan Tingkat Lanjut GitHub](https://docs.github.com/get-started/learning-about-github/about-github-advanced-security)
+* [Pelajari selengkapnya tentang GitHub Actions](https://docs.github.com/actions/learn-github-actions/understanding-github-actions)
+* [Pelajari lebih lanjut cara menggunakan file SARIF dengan Pemindaian Kode](https://docs.github.com/code-security/code-scanning/integrating-with-code-scanning/sarif-support-for-code-scanning)
+* [Pemecahan masalah pemindaian kode](https://docs.github.com//code-security/code-scanning/troubleshooting-code-scanning)
+* [Titik akhir REST API untuk pemindaian kode](https://docs.github.com/rest/code-scanning/code-scanning)
