@@ -43,6 +43,22 @@ Proyek GitHub baru memberikan pengalaman yang lebih kaya yang memungkinkan Anda 
 
 # Daftar lengkap penyempurnaan Proyek
 
+## Tables and boards
+* Merencanakan dan melacak pekerjaan dalam tampilan tabel atau papan
+* Peringkat, urutkan, dan kelompokkan dalam tabel berdasarkan bidang kustom apa pun
+* Membuat draf masalah dengan deskripsi dan metadata terperinci
+* Mewujudkan perspektif apa pun dengan pemfilteran token dan tampilan yang disimpan
+* Menyesuaikan kartu dan kelompokkan di papan Proyek
+* Pembaruan Project waktu nyata dan indikator kehadiran pengguna
+
+## Data
+Tentukan bidang kustom jenis: teks, angka, tanggal, iterasi, dan pilihan tunggal
+Konfigurasikan iterasi dengan rentang tanggal dan jeda yang fleksibel untuk mewakili sprint, siklus, atau peta jalan triwulanan Anda
+Melihat permintaan pull dan peninjau yang ditautkan di tampilan tabel dan papan
+## Insight
+## Automation
+
+
 
 
 
