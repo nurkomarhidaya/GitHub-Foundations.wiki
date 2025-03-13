@@ -95,9 +95,20 @@ Berikut adalah langkah-langkah tentang cara menavigasi ke mereka:
 
 ![image](https://github.com/user-attachments/assets/c8899f02-8031-427d-9459-2b2a0638bcdf)
 
+## Ringkasan
+Dalam modul ini, Anda belajar tentang Proyek GitHub. Alat manajemen proyek GitHub menghubungkan perencanaan Anda langsung dengan pekerjaan yang dilakukan tim Anda di GitHub, dan secara fleksibel beradaptasi dengan apa pun yang dibutuhkan tim Anda kapan saja.
 
+Anda belajar cara:
 
+* Membangun proyek organisasi
+* Otomatiskan dan atur Proyek Anda
 
+Pelajari lebih lanjut
+
+* [Saat bepergian dengan Proyek GitHub di GitHub Mobile (beta publik)](https://github.blog/news-insights/product-news/on-the-go-with-github-projects-on-github-mobile-public-beta/)
+* [Menggunakan API untuk Mengelola Proyek](https://docs.github.com/issues/planning-and-tracking-with-projects/automating-your-project/using-the-api-to-manage-projects)
+* [Mengotomatiskan Proyek menggunakan Tindakan](https://docs.github.com/issues/planning-and-tracking-with-projects/automating-your-project/automating-projects-using-actions)
+* [Mengarsipkan Item Secara Otomatis](https://docs.github.com/issues/planning-and-tracking-with-projects/automating-your-project/archiving-items-automatically)
 
 
 
