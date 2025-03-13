@@ -52,11 +52,20 @@ Proyek GitHub baru memberikan pengalaman yang lebih kaya yang memungkinkan Anda 
 * Pembaruan Project waktu nyata dan indikator kehadiran pengguna
 
 ## Data
-Tentukan bidang kustom jenis: teks, angka, tanggal, iterasi, dan pilihan tunggal
-Konfigurasikan iterasi dengan rentang tanggal dan jeda yang fleksibel untuk mewakili sprint, siklus, atau peta jalan triwulanan Anda
-Melihat permintaan pull dan peninjau yang ditautkan di tampilan tabel dan papan
-## Insight
+* Tentukan bidang kustom jenis: teks, angka, tanggal, iterasi, dan pilihan tunggal
+* Konfigurasikan iterasi dengan rentang tanggal dan jeda yang fleksibel untuk mewakili sprint, siklus, atau peta jalan triwulanan Anda
+* Melihat permintaan pull dan peninjau yang ditautkan di tampilan tabel dan papan
+
+## Insight ( Wawasan )
+* Membuat dan mengonfigurasi bagan batang, kolom, garis, dan area tumpuk kustom
+* Gunakan fungsi agregasi seperti jumlah, hitungan, rata-rata, min, dan maks untuk mendapatkan wawasan yang tepat
+* Pertahankan bagan dan bagikan dengan URL untuk memberi tahu semua orang
+
 ## Automation
+* API Proyek GraphQLV2
+* Aplikasi GitHub Cakupan proyek
+* Peristiwa webhook untuk pembaruan metadata item Project
+* Tindakan GitHub untuk mengotomatiskan penambahan masalah ke Proyek
 
 
 
