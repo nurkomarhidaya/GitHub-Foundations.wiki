@@ -59,6 +59,21 @@ Menambahkan bidang iterasi ke Proyek Anda dapat membantu Anda dan tim Anda memvi
 Setelah Anda menyiapkan bidang iterasi, Anda sekarang dapat menetapkan fase iterasi apa yang Anda inginkan untuk setiap masalah dan permintaan pull Anda.
 Sekarang setelah Anda memprioritaskan dan mengatur Proyek Anda, mari kita lihat cara melihat Proyek Anda dari perspektif tampilan papan.
 
+## Membuat tampilan papan
+
+Tampilan papan Proyek Anda memungkinkan Anda melihat tugas yang akan datang dengan cara yang lebih visual.
+Mari kita telusuri cara mengaktifkan dan menjalankan tampilan papan Anda.
+
+1. Pada tampilan yang saat ini terbuka, pilih panah bawah.
+2. Di bawah Tata Letak, pilih Papan. Saat Anda mengubah tata letak, Project Anda menampilkan indikator untuk menunjukkan tampilan telah dimodifikasi.
+3. Pilih tombol Simpan di kanan atas papan.
+4. Anda dapat mengganti nama tampilan dengan mengklik dua kali tab tampilan, dan memilih keluar dari tab untuk menyimpan secara otomatis.
+5. Perhatikan langkah-langkah ini juga dapat dilakukan dengan memilih Tampilan Baru di sebelah kanan tampilan yang ada.
+
+Sekarang, Anda dapat menarik dan melepas masalah dan permintaan pull ke berbagai kolom.
+
+![image](https://github.com/user-attachments/assets/299fc42c-adb3-4ff2-9e61-3b1e1d3b64d5)
+
 
 
 
