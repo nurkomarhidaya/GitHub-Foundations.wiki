@@ -162,7 +162,25 @@ Anda dapat memulai alur kerja Anda di GitHub.dev dan terus mengerjakan Codespace
 
 Untuk melanjutkan pekerjaan Anda di Codespace, pilih Lanjutkan Bekerja pada.... Pilih Buat Codespace Baru untuk membuat Codespace di cabang Anda saat ini. Sebelum memilih opsi ini, Anda harus melakukan perubahan apa pun.
 
+# Latihan - Kode dengan Codespaces dan Visual Studio Code
 
+Sekarang setelah Anda memahami siklus hidup dan proses Codespaces, saatnya untuk berlatih pengkodean di Codespaces dan Visual Studio Code (VS Code). Gunakan petunjuk berikut untuk menyelesaikan latihan ini.
+
+## Peraturan
+
+1. Klik kanan tautan [latihan GitHub](https://github.com/skills/code-with-codespaces) untuk membukanya di tab baru.
+2. Pada halaman Selamat Datang Latihan GitHub, klik kanan tombol Mulai kursus untuk membukanya di tab baru
+  * Di tab baru, sebagian besar perintah secara otomatis diisi untuk Anda.
+  * Untuk pemilik, pilih akun pribadi Anda atau organisasi untuk menghosting repositori.
+  * Sebaiknya buat repositori publik, karena repositori privat menggunakan menit Tindakan
+
+3. Gulir ke bawah dan pilih tombol Buat repositori di bagian bawah formulir.
+4. Setelah repositori baru Anda dibuat, tunggu sekitar 20 detik, lalu segarkan halaman. Ikuti petunjuk langkah demi langkah di README repositori baru.
+
+Saat Anda menyelesaikan latihan di GitHub, kembali ke sini ke:
+* Selesaikan pemeriksaan pengetahuan.
+* Tinjau ringkasan dari apa yang Anda pelajari dalam modul ini.
+* Dapatkan lencana untuk menyelesaikan modul ini.
 
 
 
