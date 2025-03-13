@@ -182,13 +182,28 @@ Saat Anda menyelesaikan latihan di GitHub, kembali ke sini ke:
 * Tinjau ringkasan dari apa yang Anda pelajari dalam modul ini.
 * Dapatkan lencana untuk menyelesaikan modul ini.
 
+![image](https://github.com/user-attachments/assets/995ac16f-571c-4619-bcd5-31ad73048497)
 
+## Ringkasan
 
+Dalam modul ini, Anda belajar tentang GitHub Codespaces, lingkungan pengembangan yang dikonfigurasi sepenuhnya yang dihosting di cloud.
 
+Anda sekarang seharusnya dapat:
+* Jelaskan GitHub Codespaces.
+* Jelaskan siklus hidup GitHub Codespace dan cara melakukan setiap langkah.
+* Tentukan berbagai penyesuaian yang dapat Anda personalisasi dengan GitHub Codespaces.
+* Pahami perbedaan antara GitHub.dev dan GitHub Codespaces.
 
+## Sumber daya
+Berikut adalah tautan ke informasi lebih lanjut tentang subjek yang kita bahas dalam modul ini:
 
+* [Panduan pemula untuk belajar coding dengan GitHub Codespaces](https://github.blog/2023-02-22-a-beginners-guide-to-learning-to-code-with-github-codespaces/)
+* [Berkembang di Ruang Kode](https://docs.github.com/en/codespaces/developing-in-codespaces/developing-in-a-codespace)
+* [Menyesuaikan Codespace Anda](https://docs.github.com/en/codespaces/customizing-your-codespace)
 
+## Memberikan umpan balik
 
+Gunakan [formulir masalah](https://github.com/githubpartners/microsoft-learn/issues/new/choose) ini untuk memberikan umpan balik konten atau perubahan yang disarankan untuk modul Microsoft Learn ini. GitHub memelihara konten ini dan anggota tim akan melakukan triase permintaan. Terima kasih telah meluangkan waktu untuk meningkatkan konten kami!
 
 
 
